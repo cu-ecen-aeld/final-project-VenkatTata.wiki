@@ -3,11 +3,11 @@
 This project aims to develop a prototype of a remote temperature monitoring system. The server (Raspberry Pi) configured with a kernel image generated using Buildroot transmits the read temperature values to a remote client configured with a kernel image generated using Buildroot. The multithreaded client uses message queues to implement Inter-Process Communication and displays the temperature values on the LCD. Also on the server-side, a LED indicator can be configured to serve as an alarm or report the status of the server. The prototype is capable of being used in any scenario such as monitoring the temperature of data center server rooms, greenhouses, or residential indoors.
 
 ## Goals
-Develop the root file system for the ARM architecture embedded device using **BUILDROOT**
-Implementing I2C driver
-Implementing GPIO driver
-Implementing Message queues (Inter-Process Communication)
-Implementing Server - Client Interface using socket implementation
+Develop the root file system for the ARM architecture embedded device using **BUILDROOT**  
+Implementing I2C driver  
+Implementing GPIO driver  
+Implementing Message queues (Inter-Process Communication)  
+Implementing Server - Client Interface using socket implementation  
 
 
 ## Motivation
