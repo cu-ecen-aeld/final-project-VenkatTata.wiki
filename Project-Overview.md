@@ -11,9 +11,9 @@ Implementing Server - Client Interface using socket implementation
 
 
 ## Motivation
-To implement the build root concepts we learned in the ECEN 5713 Advanced Embedded Software Development class on real hardware.
-Develop driver interface for I2C sensor and handle GPIOs
-Message Queue
+To implement the build root concepts we learned in the ECEN 5713 Advanced Embedded Software Development class on real hardware  
+Develop driver interface for I2C sensor and handle GPIOs  
+Message Queue  
 
 # Target Build System
 Buildroot will be used as a target build system on both server and client.
