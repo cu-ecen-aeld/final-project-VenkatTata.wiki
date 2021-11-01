@@ -1,6 +1,6 @@
 # Project Overview
 ## Project Definition
-This project aims to develop a prototype of a remote temperature monitoring system. The server (Raspberry Pi) configured with a kernel image generated using Buildroot transmits the read temperature values to a remote client configured with a kernel image generated using Buildroot. The multithreaded client uses message queues to implement Inter-Process Communication and displays the temperature values on the LCD. Also on the server-side, a LED indicator can be configured to serve as an alarm or report the status of the server. The prototype is capable of being used in any scenario such as monitoring the temperature of data center server rooms, greenhouses, or residential indoors.
+This project aims to develop a prototype of a remote temperature monitoring system. The server (Raspberry Pi) configured with a kernel image generated using Buildroot transmits the read temperature values to a remote client configured with a kernel image generated using Buildroot. The multithreaded client uses message queues to implement Inter-Process Communication and displays the temperature values on the LCD. Also on the client-side, a LED indicator can be configured to serve as an alarm or report the connection status of the client. The prototype is capable of being used in any scenario such as monitoring the temperature of data center server rooms, greenhouses, or residential indoors.
 
 ## Goals
 Develop the root file system for the ARM architecture embedded device using **BUILDROOT**  
@@ -12,8 +12,8 @@ Implementing Server - Client Interface using socket implementation
 
 ## Motivation
 To implement the build root concepts we learned in the ECEN 5713 Advanced Embedded Software Development class on real hardware  
-Develop driver interface for I2C sensor and handle GPIOs  
-Message Queue  
+Develop and configure the driver interface for the I2C sensor and handle GPIOs   
+Implement message queues to support the already developed multi-threaded socket as a new learning  
 
 # Target Build System
 Buildroot will be used as a target build system on both server and client.
@@ -45,7 +45,13 @@ Repository with server-client common code - [Shared Repository](https://github.c
 # Group Overview
 ## Team project members:
 Midhun Kumar Koneru:
+* Implementing the Buildroot client socket and necessary communication interface with the server socket  
+* Interface LCD  
+* Implement GPIO driver  
 Venkat Tata:
+* Implementing the Buildroot server socket and necessary communication interface with the client socket  
+* Implement I2C interface and configure the temperature sensor  
+* Implement message queues (IPC)  
 
 # Schedule Page
 Click [here](https://github.com/cu-ecen-aeld/final-project-VenkatTata/wiki/Final-Project-Assignment-Schedule-Page) for the project schedule page.
