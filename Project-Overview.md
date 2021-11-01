@@ -47,7 +47,8 @@ Repository with server-client common code - [Shared Repository](https://github.c
 Midhun Kumar Koneru:
 * Implementing the Buildroot client socket and necessary communication interface with the server socket  
 * Interface LCD  
-* Implement GPIO driver
+* Implement GPIO driver  
+
 Venkat Tata:
 * Implementing the Buildroot server socket and necessary communication interface with the client socket  
 * Implement I2C interface and configure the temperature sensor  
