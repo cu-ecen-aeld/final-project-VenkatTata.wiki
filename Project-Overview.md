@@ -31,14 +31,16 @@ We will use the Socket Server Application Code which we have developed as a part
 # New Content
 1. Socket communication between both Raspberry Pi boards.
 2. I2C interface.
+3. Message queues
+4. GPIO driver
 
 # Shared Material
 TMP 102 Sensor - Used in Midhun's PES Project.
 
 # Source Code Organization
-Server Buildroot Repository with Temperature Sensor Interface hosted at [Server Repository](https://github.com/cu-ecen-aeld/final-project-VenkatTata)
-Client Buildroot Repository with Display implementation hosted at - [Client Repository](https://github.com/cu-ecen-aeld/final-project-midhun9)
-Repository with server-client common code - [Shared Repository](https://github.com/cu-ecen-aeld/final-project-support-midhun-venkat)
+Server Buildroot Repository with Temperature Sensor Interface hosted at [Server Repository](https://github.com/cu-ecen-aeld/final-project-VenkatTata)  
+Client Buildroot Repository with Display implementation hosted at - [Client Repository](https://github.com/cu-ecen-aeld/final-project-midhun9)  
+Repository with server-client common code - [Shared Repository](https://github.com/cu-ecen-aeld/final-project-support-midhun-venkat)  
 
 # Group Overview
 ## Team project members:
@@ -46,4 +48,4 @@ Midhun Kumar Koneru:
 Venkat Tata:
 
 # Schedule Page
-[Link](https://duckduckgo.com) to project schedule page.
+Click [here](https://github.com/cu-ecen-aeld/final-project-VenkatTata/wiki/Final-Project-Assignment-Schedule-Page) for the project schedule page.
