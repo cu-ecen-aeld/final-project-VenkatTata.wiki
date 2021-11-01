@@ -36,8 +36,9 @@ We will use the Socket Server Application Code which we have developed as a part
 TMP 102 Sensor - Used in Midhun's PES Project.
 
 # Source Code Organization
-Buildroot Repository - [Link](https://duckduckgo.com).
-I2C driver and application code - [Link](https://duckduckgo.com).
+Server Buildroot Repository with Temperature Sensor Interface hosted at [Server Repository](https://github.com/cu-ecen-aeld/final-project-VenkatTata)
+Client Buildroot Repository with Display implementation hosted at - [Client Repository](https://github.com/cu-ecen-aeld/final-project-midhun9)
+Repository with server-client common code - [Shared Repository](https://github.com/cu-ecen-aeld/final-project-support-midhun-venkat)
 
 # Group Overview
 ## Team project members:
