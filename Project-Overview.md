@@ -15,6 +15,9 @@ To implement the build root concepts we learned in the ECEN 5713 Advanced Embedd
 Develop and configure the driver interface for the I2C sensor and handle GPIOs   
 Implement message queues to support the already developed multi-threaded socket as a new learning  
 
+## Block Diagram
+![Final Project Block Diagram](https://github.com/cu-ecen-aeld/final-project-VenkatTata/blob/main/aesd_blockdiagram.drawio.png)
+
 # Target Build System
 Buildroot will be used as a target build system on both server and client.
 
