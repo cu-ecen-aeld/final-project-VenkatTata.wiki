@@ -1,8 +1,8 @@
 # Project Backlog
 | Target Milestone  | Status | Owner| Issue Link|
 | ------------- | ------------- | ------------- | ------------- |
-| Sprint 1  | :x:  | Venkat | [Server Buildroot bringup on RaspberryPi](https://github.com/cu-ecen-aeld/final-project-midhun9)  |
-| Sprint 1  | :x:  | Midhun | [Client Buildroot bringup on RaspberryPi](https://github.com/cu-ecen-aeld/final-project-VenkatTata)  |
+| Sprint 1  | :x:  | Venkat | [Server Buildroot bringup on RaspberryPi](https://github.com/cu-ecen-aeld/final-project-VenkatTata)  |
+| Sprint 1  | :x:  | Midhun | [Client Buildroot bringup on RaspberryPi](https://github.com/cu-ecen-aeld/final-project-midhun9)  |
 
 # Status Icons  
 :x: Not started (Issue should include DoD)  
