@@ -30,7 +30,7 @@ Buildroot will be used as a target build system on both server and client.
 As of now, we did not plan to use any open-source projects. If any project is used, we will update it here.
 
 # Previously Discussed Content
-We will use the Socket Server Application Code which we have developed as a part of our course assignment.
+We will use the Socket Server Application Code which we have developed as a part of our course assignment. Also, the Buildroot build system done in Assignment 4 will be referenced to generate an image for RaspberryPi.
 # New Content
 1. Socket communication between both Raspberry Pi boards.
 2. I2C interface.
