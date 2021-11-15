@@ -1,6 +1,6 @@
 # Project Overview
 ## Project Definition
-This project aims to develop a prototype of a remote temperature monitoring system. The server (Raspberry Pi) configured with a kernel image generated using Buildroot transmits the read temperature values to a remote client configured with a kernel image generated using Buildroot. The multithreaded client uses message queues to implement Inter-Process Communication and displays the temperature values on the LCD. Also on the client-side, a LED indicator can be configured to serve as an alarm or report the connection status of the client. The prototype is capable of being used in any scenario such as monitoring the temperature of data center server rooms, greenhouses, or residential indoors.
+This project aims to develop a prototype of a remote temperature monitoring system. The server (Raspberry Pi) configured with a kernel image generated using Buildroot transmits the read temperature values to a remote client configured with a kernel image generated using Buildroot. The multithreaded client uses message queues to implement Inter-Process Communication and displays the temperature values on the LCD. Also on the client-side, a LED indicator can be configured to serve as an alarm or report the connection status of the client. The prototype is capable of being used in any scenario such as monitoring the temperature of data center server rooms, greenhouses, or residential indoors. Also, the server shall operate as a bluetooth server that advertises and transfers temperature value as a characteristic.
 
 ## Goals
 Develop the root file system for the ARM architecture embedded device using **BUILDROOT**  
@@ -8,12 +8,13 @@ Implementing I2C driver
 Implementing GPIO driver  
 Implementing Message queues (Inter-Process Communication)  
 Implementing Server - Client Interface using socket implementation  
-
+Implementing a Bluetooth server and exposing a characteristic value
 
 ## Motivation
 To implement the build root concepts we learned in the ECEN 5713 Advanced Embedded Software Development class on real hardware  
 Develop and configure the driver interface for the I2C sensor and handle GPIOs   
 Implement message queues to support the already developed multi-threaded socket as a new learning  
+Implement Bluetooth to provide the additional features of being able to monitor temperature values via Bluetooth on a mobile device(Bluetooth client).
 
 ## Block Diagram
 ![Final Project Block Diagram](https://github.com/cu-ecen-aeld/final-project-VenkatTata/blob/master/aesd_blockdiagram.drawio.png)
@@ -27,15 +28,17 @@ Buildroot will be used as a target build system on both server and client.
 3. LCD
 
 # Open Source Projects Used
-As of now, we did not plan to use any open-source projects. If any project is used, we will update it here.
+As of now, we plan to use Buildroot open source project. If any project is used, we will update it here.
 
 # Previously Discussed Content
 We will use the Socket Server Application Code which we have developed as a part of our course assignment. Also, the Buildroot build system done in Assignment 4 will be referenced to generate an image for RaspberryPi.
+
 # New Content
 1. Socket communication between both Raspberry Pi boards.
 2. I2C interface.
 3. Message queues
 4. GPIO driver
+5. Bluetooth communication between server RPi and a mobile (Bluetooth client)
 
 # Shared Material
 TMP 102 Sensor - Used in Midhun's PES Project.
@@ -55,7 +58,7 @@ Midhun Kumar Koneru:
 Venkat Tata:
 * Implementing the Buildroot server socket and necessary communication interface with the client socket  
 * Implement I2C interface and configure the temperature sensor  
-* Implement message queues (IPC)  
+* Implement bluetooth
 
 # Schedule Page
 Click [here](https://github.com/cu-ecen-aeld/final-project-VenkatTata/wiki/Final-Project-Assignment-Schedule-Page) for the project schedule page.
