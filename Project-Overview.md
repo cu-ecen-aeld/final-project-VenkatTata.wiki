@@ -12,7 +12,6 @@ Implementing a Bluetooth server and exposing a characteristic value
 ## Motivation
 To implement the build root concepts we learned in the ECEN 5713 Advanced Embedded Software Development class on real hardware  
 Develop and configure the driver interface for the I2C sensor and handle GPIOs   
-Implement message queues to support the already developed multi-threaded socket as a new learning  
 Implement Bluetooth to provide the additional features of being able to monitor temperature values via Bluetooth on a mobile device(Bluetooth client).
 
 ## Block Diagram
