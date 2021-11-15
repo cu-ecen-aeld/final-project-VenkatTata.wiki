@@ -1,12 +1,11 @@
 # Project Overview
 ## Project Definition
-This project aims to develop a prototype of a remote temperature monitoring system. The server (Raspberry Pi) configured with a kernel image generated using Buildroot transmits the read temperature values to a remote client configured with a kernel image generated using Buildroot. The multithreaded client uses message queues to implement Inter-Process Communication and displays the temperature values on the LCD. Also on the client-side, a LED indicator can be configured to serve as an alarm or report the connection status of the client. The prototype is capable of being used in any scenario such as monitoring the temperature of data center server rooms, greenhouses, or residential indoors. Also, the server shall operate as a bluetooth server that advertises and transfers temperature value as a characteristic.
+This project aims to develop a prototype of a remote temperature monitoring system. The server (Raspberry Pi) configured with a kernel image generated using Buildroot transmits the read temperature values to a remote client configured with a kernel image generated using Buildroot. The multithreaded client displays the temperature values on the LCD. Also on the client-side, a LED indicator can be configured to serve as an alarm or report the connection status of the client. The prototype is capable of being used in any scenario such as monitoring the temperature of data center server rooms, greenhouses, or residential indoors. Also, the server shall operate as a bluetooth server that advertises and transfers temperature value as a characteristic.
 
 ## Goals
 Develop the root file system for the ARM architecture embedded device using **BUILDROOT**  
 Implementing I2C driver  
 Implementing GPIO driver  
-Implementing Message queues (Inter-Process Communication)  
 Implementing Server - Client Interface using socket implementation  
 Implementing a Bluetooth server and exposing a characteristic value
 
@@ -36,9 +35,8 @@ We will use the Socket Server Application Code which we have developed as a part
 # New Content
 1. Socket communication between both Raspberry Pi boards.
 2. I2C interface.
-3. Message queues
+3. Bluetooth communication between server RPi and a mobile (Bluetooth client)
 4. GPIO driver
-5. Bluetooth communication between server RPi and a mobile (Bluetooth client)
 
 # Shared Material
 TMP 102 Sensor - Used in Midhun's PES Project.
