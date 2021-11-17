@@ -7,9 +7,9 @@
 | Sprint 2  | :heavy_check_mark:  |  Venkat | [Send commands and read values from I2C based temperature sensor](https://github.com/cu-ecen-aeld/final-project-VenkatTata/issues/5)  |
 | Sprint 2  | :heavy_check_mark:  |  Midhun | [GPIO driver interface](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/2)  |
 | Sprint 3  | :x:  |  Venkat | [Integration of temperature sensor with socket implementation](https://github.com/cu-ecen-aeld/final-project-VenkatTata/issues/6)  |
-| Sprint 3  | :x:  |  Venkat | [Enable bluetooth and use BlueZ to initiate a connection](https://github.com/cu-ecen-aeld/final-project-VenkatTata/issues/7)  |
-| Sprint 3  | :x:  |  Venkat | [Advertise using RPi as server and expose a characteristic value](https://github.com/cu-ecen-aeld/final-project-VenkatTata/issues/8)  |
-| Sprint 3  | :x:  |  Midhun | [Interface LCD with RPi](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/3)   |
+| Sprint 3  | :heavy_plus_sign:  |  Venkat | [Enable bluetooth and use BlueZ to initiate a connection](https://github.com/cu-ecen-aeld/final-project-VenkatTata/issues/7)  |
+| Sprint 3  | :heavy_plus_sign:  |  Venkat | [Advertise using RPi as server and expose a characteristic value](https://github.com/cu-ecen-aeld/final-project-VenkatTata/issues/8)  |
+| Sprint 3  | :heavy_plus_sign:  |  Midhun | [Interface LCD with RPi](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/3)   |
 | Sprint 3  | :x:  |  Midhun | [Implement client socket program](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/4)  |
 
 # Status Icons  
