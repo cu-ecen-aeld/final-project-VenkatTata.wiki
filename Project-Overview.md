@@ -4,15 +4,15 @@ This project aims to develop a prototype of a remote temperature monitoring syst
 
 ## Goals
 Develop the root file system for the ARM architecture embedded device using **BUILDROOT**  
-Implementing I2C driver  
-Implementing GPIO driver  
-Implementing Server - Client Interface using socket implementation  
-Implementing a Bluetooth LE server that reads the temperature values on the BlueTooth client (App)
+* Implementing I2C driver  
+* Implementing GPIO driver  
+* Implementing Server - Client Interface using socket implementation  
+* Implementing a Bluetooth LE server that sends the temperature values to the BlueTooth client (App)
 
 ## Motivation
-To implement the build root concepts we learned in the ECEN 5713 Advanced Embedded Software Development class on real hardware  
-Develop and configure the driver interface for the I2C sensor and handle GPIOs   
-Implement Bluetooth LE to provide the additional features of being able to monitor temperature values via Bluetooth on a mobile device(Bluetooth client).
+* To implement the build root concepts we learned in the ECEN 5713 Advanced Embedded Software Development class on real hardware  
+* Develop and configure the driver interface for the I2C sensor and handle GPIOs   
+* Implement Bluetooth LE to provide the additional features of being able to monitor temperature values via Bluetooth on a mobile device(Bluetooth client).
 
 ## Block Diagram
 ![Final Project Block Diagram](https://github.com/cu-ecen-aeld/final-project-VenkatTata/blob/master/AESD_updated_block_diagram.jpeg)
@@ -26,7 +26,7 @@ Buildroot will be used as a target build system on both server and client.
 3. LCD
 
 # Open Source Projects Used
-Buildroot is an open-source project used. Also, the Bluez utilities and tools are used for the creation of the BlueTooth Low Energy server. If any project is used, we will update it here.
+[Buildroot](https://github.com/buildroot/buildroot) is an open-source project used. Also, the [Bluez](https://git.kernel.org/pub/scm/bluetooth/bluez.git/tree/) utilities and tools are used for the creation of the BlueTooth Low Energy server. [Libgpiod](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/) and [WiringPi](https://github.com/WiringPi/WiringPi) are used for the GPIO interface and LCD interface respectively.
 
 # Previously Discussed Content
 We will use the Socket Server Application Code which we have developed as a part of our course assignment. Also, the Buildroot build system done in Assignment 4 will be referenced to generate an image for RaspberryPi.
