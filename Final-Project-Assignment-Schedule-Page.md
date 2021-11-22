@@ -9,8 +9,9 @@
 | Sprint 3  | :heavy_check_mark:  |  Venkat | [Integration of temperature sensor with socket implementation](https://github.com/cu-ecen-aeld/final-project-VenkatTata/issues/6)  |
 | Sprint 3  | :heavy_check_mark:  |  Venkat | [Enable bluetooth and use BlueZ to initiate a connection](https://github.com/cu-ecen-aeld/final-project-VenkatTata/issues/7)  |
 | Sprint 3  | :heavy_check_mark:  |  Venkat | [Advertise using RPi as server and expose a characteristic value](https://github.com/cu-ecen-aeld/final-project-VenkatTata/issues/8)  |
-| Sprint 3  | :heavy_plus_sign:  |  Midhun | [Interface LCD with RPi](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/3)   |
+| Sprint 3  | :heavy_check_mark:  |  Midhun | [Interface LCD with RPi](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/3)   |
 | Sprint 3  | :heavy_check_mark:  |  Midhun | [Implement client socket program](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/4)  |
+| Sprint 4  | :heavy_plus_sign:  |  Midhun | [Integrate LCD with client socket program](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/5)  |
 
 # Status Icons  
 :x: Not started (Issue should include DoD)  
