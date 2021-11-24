@@ -11,7 +11,7 @@
 | Sprint 3  | :heavy_check_mark:  |  Venkat | [Advertise using RPi as server and expose a characteristic value](https://github.com/cu-ecen-aeld/final-project-VenkatTata/issues/8)  |
 | Sprint 3  | :heavy_check_mark:  |  Midhun | [Interface LCD with RPi](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/3)   |
 | Sprint 3  | :heavy_check_mark:  |  Midhun | [Implement client socket program](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/4)  |
-| Sprint 4  | :heavy_plus_sign:  |  Midhun | [Integrate LCD with client socket program](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/5)  |
+| Sprint 4  | :heavy_check_mark:  |  Midhun | [Integrate LCD with client socket program](https://github.com/cu-ecen-aeld/final-project-midhun9/issues/5)  |
 
 # Status Icons  
 :x: Not started (Issue should include DoD)  
