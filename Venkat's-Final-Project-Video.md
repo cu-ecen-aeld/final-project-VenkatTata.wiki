@@ -7,11 +7,9 @@ This page provides an overview of Venkat's contribution to the AESD Final Projec
 The video demonstrates:
 
 * Setup of the Raspberry Pi 3B implemented (Socket) Server and its interface with I2C based temperature sensor TMP102
-* [Temperature measurement](https://github.com/cu-ecen-aeld/final-project-VenkatTata/blob/master/tempsensor/i2ctemp.c) code walkthrough and integration of `temperature measurement` code as a thread implementation in the [Socket server](https://github.com/cu-ecen-aeld/final-project-VenkatTata/blob/master/server/aesdsocket.c) code
-* Configuration, services, and characteristics definition in the [Bluetooth Low Energy Server code](https://github.com/cu-ecen-aeld/final-project-VenkatTata/blob/master/bluez5_utils_5.55/tools/btgatt-server.c) implementation
 * Booting up of Raspberry Pi with the minimal OS that was generated and flashed onto the SD card 
 * SSH to the Raspberry Pi and Log in as root
-* Detection of the sensor on the I2C bus and socket server working
+* Detection of the sensor on the I2C bus and socket server working that illustrates the transfer of temperature values to the client socket
 * Detection of Bluetooth adapter and configuring the Raspberry Pi as a server that advertises and connects to Bluetooth LE Clients
 * Working of the GATT Server by connecting to it from a Bluetooth Client mobile Application
 
