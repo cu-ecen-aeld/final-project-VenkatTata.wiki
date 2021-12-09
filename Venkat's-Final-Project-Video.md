@@ -10,8 +10,8 @@ The video demonstrates:
 * Booting up of Raspberry Pi with the minimal OS that was generated and flashed onto the SD card 
 * SSH to the Raspberry Pi and Log in as root
 * Detection of the sensor on the I2C bus and socket server working that illustrates the transfer of temperature values to the client socket
-* Detection of Bluetooth adapter and configuring the Raspberry Pi as a server that advertises and connects to Bluetooth LE Clients
-* Working of the GATT Server by connecting to it from a Bluetooth Client mobile Application
+* Configuring the Raspberry Pi as a server that advertises and connects to Bluetooth LE Clients
+* Working of the GATT Server by connecting to it from a Bluetooth Client mobile Application and enabling notifications for the temperature measurement characteristic
 
 ## Challenges
 
