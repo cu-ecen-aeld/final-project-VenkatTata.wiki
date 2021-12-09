@@ -2,7 +2,7 @@
 This page provides an overview of Venkat's contribution to the AESD Final Project
 
 # Video Outline
-Click link to watch demo: [Demo video](https://drive.google.com/file/d/1kdDJDUtSCtHUBT0doatA702G280dGqa0/view?usp=sharing)
+Click the link to watch the demo: [Demo video](https://drive.google.com/file/d/1vyn7O7M2ZYgvlmXnelIllg7T2n03A7AS/view?usp=sharing)
 
 The video demonstrates:
 
