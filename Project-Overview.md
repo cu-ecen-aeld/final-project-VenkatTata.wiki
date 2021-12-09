@@ -59,3 +59,7 @@ Venkat Tata:
 
 # Schedule Page
 Click [here](https://github.com/cu-ecen-aeld/final-project-VenkatTata/wiki/Final-Project-Assignment-Schedule-Page) for the project schedule page.
+
+# Student Video Demos
+[Midhun's Final Project Video](https://github.com/cu-ecen-aeld/final-project-midhun9/wiki/Midhun's-Final-Project-Video)  
+[Venkat's Final Project Video](https://github.com/cu-ecen-aeld/final-project-VenkatTata/wiki/Venkat's-Final-Project-Video)
